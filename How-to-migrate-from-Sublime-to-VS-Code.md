@@ -28,5 +28,14 @@ Below table is about the useful keys mapping between Sublime and VS Code.
 |ctrl+c|Copy line (empty selection) or copy selected content|
 |ctrl+enter|Insert line below|
 
+##What I need?
+You could write down the shortcut key you used frequently in Sublime and I will update the Mapping table of shortcut key in VS Code. 
+
+Feel free to edit this wiki page !!
+
+| Key | Detail |
+|:---:|:---|
+|the shortcut key|describtion of the shortcut |
+
 [1]:https://code.visualstudio.com/Docs/customization/keybindings
 [2]:https://code.visualstudio.com/Docs/customization/keybindings#_customizing-shortcuts
