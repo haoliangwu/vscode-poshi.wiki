@@ -1,4 +1,4 @@
-I know lots of people never use VS Code before. Because most of the POSHI test case and source files are written by Sublime, you have got used to using it to maintain or write POSHI by some really useful default shortcut keys in Sublime， even though you set several custom shortcut for your own editorial habits.  
+I know lots of people never used VS Code before. Because most of the POSHI test cases and source files are written by Sublime, you have got used to using it to maintain or write POSHI by some really useful default shortcut keys in Sublime， even though you set several custom shortcut for your own editorial habits.  
 
 So the purpose of this wiki is helping you migrate from Sublime to VS Code as soon as possible. 
 
@@ -17,7 +17,7 @@ Below table is about the useful keys mapping between Sublime and VS Code.
 |ctrl+p|ctrl+p or F1|Open file here shortly|
 |ctrl+f|ctrl+f|Search content|
 |ctrl+k+b|ctrl+b|Toggle Side Bar visibility|
-|ctrl+tab|ctrl+`|Cycle between opened files|
+|ctrl+tab|ctrl+` |Cycle between opened files|
 |ctrl+l|ctrl+i|Select line|
 |ctrl+/|ctrl+/| Toggle line comment |
 
