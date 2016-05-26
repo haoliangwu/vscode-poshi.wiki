@@ -1,6 +1,7 @@
 #This wiki helps you to install the extension step by step.
 
 ##Install
+
 ###Marketplace
 You could install it by MS Marketplace directly. Follow steps:
 
@@ -15,7 +16,8 @@ You could also install it by the local way, as long as you have .vsix file. You 
 1. Drag it to the vs code directly.
 2. Wait several seconds, when Extension installs successfully, vs code will prompt you to restart.
 
-## Set
+## Set Property
+
 When you finish installing, you need to set some properties before you start using it. Here are some scenarios:
 ### only one repo
 It means you only have one Liferay portal repo, you need to process ``checkout`` first to get the source code of different branches
@@ -37,8 +39,7 @@ In this scenario, you need to set multiple properties according to the different
 
 ### setting code block
 For Win
-
->
+```
 {
     // The absolute project path of Liferay Portal.
     "poshi.liferay.home": "C:\\liferay\\portal\\portal-6210",
@@ -46,10 +47,10 @@ For Win
     // The relative project path of POSHI.
     "poshi.project.home": "\\portal-web\\test\\functional\\com\\liferay\\portalweb"
 }
+```
 
 For Mac/Linux
-
->
+```
 {
     // The absolute project path of Liferay Portal.
     "poshi.liferay.home": "/home/lyon/liferay/portal/portal-6210",
@@ -57,3 +58,6 @@ For Mac/Linux
     // The relative project path of POSHI.
     "poshi.project.home": "/portal-web/test/functional/com/liferay/portalweb"
 }
+```
+
+Then you could enjoy it when you open the file with poshi ext(.testcase, .macro, .function and .path).
