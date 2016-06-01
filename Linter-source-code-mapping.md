@@ -21,6 +21,7 @@ The rules only for **.macro** source files.
 
 | Code  | Rule |
 | :------- | ------- |
+|m-1-1|lower camel case for command name|
 
 
 ## Testcase
