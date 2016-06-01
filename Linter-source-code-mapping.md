@@ -11,18 +11,21 @@ The general rules for all poshi source files.
 
 ## Function
 The rules only for **.function** source files.
+
 | Code  | Rule |
 | :------- | ------- |
 
 
 ## Macro
 The rules only for **.macro** source files.
+
 | Code  | Rule |
 | :------- | ------- |
 
 
 ## Testcase
 The rules only for **.testcase** source files.
+
 | Code  | Rule |
 | :------- | ------- |
 |t-1-1|upper camel case for command name|
