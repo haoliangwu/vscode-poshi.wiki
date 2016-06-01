@@ -1,7 +1,7 @@
 Below is a list of all supported rules of the vscode poshi extension Linter.
 
 ## General
-The general rules for all poshi source files.
+The general rules for **all** poshi source files.
 
 | Code  | Rule |
 | :------- | ------- |
