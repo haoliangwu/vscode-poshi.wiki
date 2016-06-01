@@ -1,5 +1,20 @@
 Below is a list of all supported rules of the vscode poshi extension Linter.
 
+The code format is: [po-type-prefix]-[linter-type-code]-[serial-number]
+
+**po-type-prefix**
+* g: general
+* t: testcase
+* m: macro
+* f: function
+* p: path
+
+**linter-type-code**
+* 1: error
+* 2: warning
+* 3: hint
+
+
 ## General
 The general rules for **all** poshi source files.
 
