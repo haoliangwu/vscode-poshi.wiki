@@ -40,7 +40,7 @@ The rules only for **.macro** source files.
 |m-2-1|has CP/PG limit|
 |m-2-2|has method limit|
 |m-2-3|has action limit|
-|m-2-4|action should be pre defined action|
+|m-2-4|use [pre defined action](https://github.com/haoliangwu/vscode-poshi/blob/dev/metrics/definedActions.json)|
 
 
 ## Testcase
