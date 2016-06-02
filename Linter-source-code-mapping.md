@@ -23,6 +23,7 @@ The general rules for **all** poshi source files.
 |g-1-1|use self close tag with no child tags|
 |g-1-2|no new line before the first child tag|
 |g-1-3|no new line after the last child tag|
+|g-1-4|space as delimiter in self closed tag|
 
 ## Function
 The rules only for **.function** source files.
