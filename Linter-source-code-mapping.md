@@ -36,8 +36,11 @@ The rules only for **.macro** source files.
 
 | Code  | Rule |
 | :------- | ------- |
-|m-1-1|lower camel case for command name|
-|m-2-1|the order of command name|
+|m-1-1|should be lower camel case for command name|
+|m-2-1|has CP/PG limit|
+|m-2-2|has method limit|
+|m-2-3|has action limit|
+|m-2-4|action should be pre defined action|
 
 
 ## Testcase
@@ -46,4 +49,3 @@ The rules only for **.testcase** source files.
 | Code  | Rule |
 | :------- | ------- |
 |t-1-1|upper camel case for command name|
-|t-2-1|the order of command name|
